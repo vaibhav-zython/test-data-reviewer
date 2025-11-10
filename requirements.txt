@@ -1,0 +1,11 @@
+Create a plaintext summary of the original project requirements.
+- Build with React 18, TypeScript, Vite; use Tailwind CSS for styling.
+- Implement Monaco Editor for JSON editing, AJV (+ajv-formats) for schema validation, React Toastify for notifications, and Zustand or React state for app state (Zustand chosen).
+- Provide no-backend browser-only app for reviewing test data cases with File System Access API support, fallback read-only picker, and JSON schema validation.
+- Layout: left read-only email + sidecar; right editable output editor with Save/Beautify/Validate; TopBar navigation, StatusBar.
+- Persist last index and selected folders/handles, handle missing files with warnings, remember dirty state, and show toasts for success/errors.
+- Match input/output files by prefix, allow creation of missing output JSON on save, and display collapsible metadata.
+- Persist case navigation index across reloads and restore last selected folders if permission allows.
+- Provide beautify, validation (block save on errors), and atomic writes to output JSON via File System Access API.
+- Surface warnings for incomplete triples, handle permission errors gracefully, avoid keyboard shortcut requirements.
+- Document install/dev steps and note browser compatibility for File System Access API.
